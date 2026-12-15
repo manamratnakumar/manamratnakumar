@@ -53,8 +53,13 @@ I enjoy solving real-world business problems by connecting data analysis with ac
 
 ## 01. Maven Fuzzy Factory – End-to-End Data Analytics
 
+## 01. Maven Fuzzy Factory – End-to-End Data Analytics
+
 [📂 View Project Repository](YOUR_MAVEN_LINK)
 
+**Technologies:** SQL | Python | Power BI | Excel
+
+Project description...
 **Technologies:** SQL | Python | Power BI | Excel
 
 An end-to-end e-commerce analytics project focused on revenue performance, marketing effectiveness, product profitability, customer purchasing behaviour, and website conversion.

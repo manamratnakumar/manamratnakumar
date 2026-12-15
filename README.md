@@ -203,7 +203,7 @@ Aditya Degree College | 2020–2023
 # CONNECT WITH ME
 
 - **GitHub:** https://github.com/manamratnakumar
-- **LinkedIn:** Add your LinkedIn profile URL
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/ratnakumar-manam-5807322b1)
 - **Email:** Add your preferred professional email
 
 ---
